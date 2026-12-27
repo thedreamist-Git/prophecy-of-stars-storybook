@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1728">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Prophecy of Stars</title>
+  <link rel="stylesheet" href="reader.css">
+  <script src="book-data.js" defer></script>
+  <script src="reader.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#book">Skip to the story</a>
+  <header class="toolbar">
+    <a class="wordmark" href="#cover" aria-label="Prophecy of Stars cover"><span class="mark" aria-hidden="true">✦</span><span class="book-title">Prophecy of Stars</span></a>
+    <nav class="tools" aria-label="Reader controls">
+      <button id="chapters" type="button" aria-haspopup="dialog"><span aria-hidden="true">≡</span> Contents</button>
+      <button id="effects" type="button" aria-pressed="true"><span aria-hidden="true">✧</span> <span class="effects-label">Effects on</span></button>
+      <button id="fullscreen" type="button" aria-pressed="false"><span aria-hidden="true">⛶</span> <span class="screen-label">Full screen</span></button>
+    </nav>
+  </header>
+
+  <main id="book" class="reader" tabindex="-1"></main>
+
+  <footer class="navigation" aria-label="Turn pages">
+    <button id="previous" type="button"><span aria-hidden="true">←</span> <span>Previous</span></button>
+    <div class="folio">
+      <span id="page-status" aria-live="polite"></span>
+      <nav class="page-dots" aria-label="Go to a page" id="page-dots"></nav>
+    </div>
+    <button id="next" type="button"><span id="next-label">Next</span> <span aria-hidden="true">→</span></button>
+  </footer>
+
+  <dialog id="contents" aria-labelledby="contents-title">
+    <header class="dialog-header">
+      <h2 id="contents-title">Contents</h2>
+      <form method="dialog"><button aria-label="Close contents" class="close-button">×</button></form>
+    </header>
+    <nav id="chapter-list" aria-label="Story chapters"></nav>
+  </dialog>
+  <noscript><p class="no-script">Enable JavaScript to open the interactive storybook.</p></noscript>
+</body>
+</html>
